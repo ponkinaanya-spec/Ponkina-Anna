@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NeuroProject>
+  <NetStruct Name="NetStruct">
+    <Layer Size="8" Name="Input">
+      <ActivationFunction Type="ActivationTANH" />
+    </Layer>
+    <HiddenLayers>
+      <ActivationFunction Type="ActivationTANH" />
+      <Layer Size="8">
+        <ActivationFunction Type="ActivationTANH" />
+      </Layer>
+    </HiddenLayers>
+    <Layer Size="1" Name="Output">
+      <ActivationFunction Type="ActivationTANH" />
+    </Layer>
+  </NetStruct>
+  <TrainerConfig Type="ResilientPropagation" Name="TrainerConfig" />
+  <RandomConfig Type="AutoRandomDecorator" Name="RandomConfig" />
+  <DataProcessor Type="BatchDataProcessor" Name="DataProcessor">
+    <DataProcessor Type="SimpleFunctionalPreprocessorLogic" IsUsed="false" CorrelationSelectMode="Mean" />
+    <DataProcessor Type="LinearScale" IsUsed="true" A="-1" B="1">
+      <InC C="108.18918918918919" D="0.054054054054054057" />
+      <InC C="1" D="1.9999999999999999e-06" />
+      <InC C="1.2616822429906542" D="0.0037383177570093459" />
+      <InC C="2.333333333333333" D="0.66666666666666663" />
+      <InC C="1" D="2" />
+      <InC C="1.2211930721119786" D="6.7761553819862172e-07" />
+      <InC C="1.6553919104785213" D="7.4368990212460403e-07" />
+      <InC C="2.1591074541538235" D="1.9666027287612146e-06" />
+      <OutC C="1.0056011169075203" D="2.2404467630081179e-07" />
+    </DataProcessor>
+  </DataProcessor>
+  <TrainingStopParams UseIterations="true" Iterations="1000" UseTeachError="false" TeachError="0.01" UseTestError="false" TestError="0.01" Name="TrainingStopParams" />
+  <DataSet Name="TrainData">
+    </DataSet>
+  <DataSet Name="TestData">
+    </DataSet>
+  <DataSet Name="CheckData">
+    </DataSet>
+  <DataSet Name="CalcData">
+    </DataSet>
+  <ErrorGraphData Name="ErrorGraphData">
+    <DataSeries Id="TrainError">
+      </DataSeries>
+    <DataSeries Id="TestError">
+      </DataSeries>
+  </ErrorGraphData>
+  <TrainStatus TotalIterations="0" Name="NetData">
+    <Array Name="Weigths">
+      <Data Index="0" Value="0.055770719383153478" />
+      <Data Index="1" Value="-0.18999569791093324" />
+      <Data Index="2" Value="-0.089988272652352305" />
+      <Data Index="3" Value="-0.1107157047404709" />
+      <Data Index="4" Value="0.09458848566560496" />
+      <Data Index="5" Value="0.070679794969164544" />
+      <Data Index="6" Value="0.1568718270819382" />
+      <Data Index="7" Value="-0.16522446694823356" />
+      <Data Index="8" Value="-0.031231272125891829" />
+      <Data Index="9" Value="-0.18808111222477186" />
+      <Data Index="10" Value="-0.11254481007855865" />
+      <Data Index="11" Value="0.002142115241344944" />
+      <Data Index="12" Value="-0.18938561212645455" />
+      <Data Index="13" Value="-0.12046493972534061" />
+      <Data Index="14" Value="0.059953775111809271" />
+      <Data Index="15" Value="0.017976592241286671" />
+      <Data Index="16" Value="-0.11182375118372133" />
+      <Data Index="17" Value="0.035706273550363488" />
+      <Data Index="18" Value="0.12377218267113066" />
+      <Data Index="19" Value="-0.19740049612877561" />
+      <Data Index="20" Value="0.12232770073312316" />
+      <Data Index="21" Value="0.079255757995290721" />
+      <Data Index="22" Value="-0.063899793392803245" />
+      <Data Index="23" Value="-0.13780820007528738" />
+      <Data Index="24" Value="0.18288522888271247" />
+      <Data Index="25" Value="-0.065362181954949305" />
+      <Data Index="26" Value="-0.16290166264794084" />
+      <Data Index="27" Value="-0.16131344926661439" />
+      <Data Index="28" Value="0.13899774653898395" />
+      <Data Index="29" Value="0.041490412546756422" />
+      <Data Index="30" Value="0.12285130930975208" />
+      <Data Index="31" Value="0.091892714677527132" />
+      <Data Index="32" Value="0.014491236581880285" />
+      <Data Index="33" Value="0.18924630559174827" />
+      <Data Index="34" Value="-0.048586249116658597" />
+      <Data Index="35" Value="0.020816252509290811" />
+      <Data Index="36" Value="0.13176186570119797" />
+      <Data Index="37" Value="0.047407900945698411" />
+      <Data Index="38" Value="0.14468276012431092" />
+      <Data Index="39" Value="0.030940858102704805" />
+      <Data Index="40" Value="0.08182873448596939" />
+      <Data Index="41" Value="-0.18167024653773511" />
+      <Data Index="42" Value="-0.10884068973938127" />
+      <Data Index="43" Value="-0.084244814559157138" />
+      <Data Index="44" Value="-0.16808320923054901" />
+      <Data Index="45" Value="-0.10688364545558793" />
+      <Data Index="46" Value="-0.15959942823610837" />
+      <Data Index="47" Value="-0.088810558755963165" />
+      <Data Index="48" Value="0.054273777705760085" />
+      <Data Index="49" Value="-0.054067128411966314" />
+      <Data Index="50" Value="-0.051927613153246954" />
+      <Data Index="51" Value="-0.11619718769140493" />
+      <Data Index="52" Value="-0.09320887118035466" />
+      <Data Index="53" Value="0.17466183508499761" />
+      <Data Index="54" Value="0.059214154098637395" />
+      <Data Index="55" Value="0.043652402266795287" />
+      <Data Index="56" Value="-0.13154454072076122" />
+      <Data Index="57" Value="0.091650719180139673" />
+      <Data Index="58" Value="-0.13463900249522864" />
+      <Data Index="59" Value="-0.048217823296940882" />
+      <Data Index="60" Value="0.19580934025463809" />
+      <Data Index="61" Value="0.055999903941637119" />
+      <Data Index="62" Value="0.022779897509858482" />
+      <Data Index="63" Value="0.073845700395949843" />
+      <Data Index="64" Value="0.13714076807592385" />
+      <Data Index="65" Value="0.11039996461849794" />
+      <Data Index="66" Value="-0.10838077121435825" />
+      <Data Index="67" Value="-0.1871599024383849" />
+      <Data Index="68" Value="-0.073818780776367249" />
+      <Data Index="69" Value="-0.092903649609718919" />
+      <Data Index="70" Value="-0.11560686256546943" />
+      <Data Index="71" Value="0.17716388573402181" />
+      <Data Index="72" Value="0.15054705058906753" />
+      <Data Index="73" Value="-0.074128847680608845" />
+      <Data Index="74" Value="0.062175466117951994" />
+      <Data Index="75" Value="-0.041747239575734285" />
+      <Data Index="76" Value="0.16581903589621744" />
+      <Data Index="77" Value="-0.016459258965040469" />
+      <Data Index="78" Value="-0.094047933400779021" />
+      <Data Index="79" Value="-0.10134899692240662" />
+      <Data Index="80" Value="0.02454725366526031" />
+    </Array>
+  </TrainStatus>
+</NeuroProject>
